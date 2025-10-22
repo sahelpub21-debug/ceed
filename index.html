@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Case Study — CEED Global Annual Conference | Strategic Communications</title>
+  <meta name="description" content="Case study B2B — Strategic Communications, Digital, Event & PR for CEED Global Annual Conference (Casablanca). Premium web page." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0f1a; --card:#0f1526cc; --muted:#a6b1d0; --text:#eef1ff; --accent:#67e8f9;
+      --accent-2:#7c3aed; --line:#1b2440; --badge:#111a33; --glass:rgba(15,21,38,.6);
+      --shadow:0 10px 30px rgba(0,0,0,.35); --radius:22px; --radius-sm:14px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;background:radial-gradient(1200px 800px at 10% -10%, #1a2150 0%, transparent 60%), radial-gradient(1000px 700px at 100% 0%, #11253f 0%, transparent 55%), var(--bg); color:var(--text); font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; line-height:1.55}
+    a{color:var(--text); text-decoration:none}
+    .container{max-width:1180px; margin:0 auto; padding:0 20px}
+    .nav{position:sticky; top:0; z-index:50; backdrop-filter:saturate(160%) blur(10px); background:linear-gradient(to bottom, rgba(11,15,26,.85), rgba(11,15,26,.35)); border-bottom:1px solid var(--line)}
+    .nav-inner{display:flex; align-items:center; justify-content:space-between; height:64px}
+    .brand{display:flex; align-items:center; gap:10px; font-weight:800; letter-spacing:.2px}
+    .brand-badge{width:36px; height:36px; border-radius:12px; background:linear-gradient(135deg, var(--accent), var(--accent-2)); box-shadow:0 8px 24px rgba(124,58,237,.35)}
+    .nav-links{display:flex; gap:18px}
+    .nav-links a{opacity:.85; font-weight:600}
+    .btn{display:inline-flex; align-items:center; gap:10px; padding:12px 18px; background:linear-gradient(135deg, var(--accent-2), #4f46e5); border-radius:14px; font-weight:700; box-shadow:0 12px 30px rgba(79,70,229,.28)}
+    .btn-outline{background:transparent; border:1px solid #2b3566; box-shadow:none}
+    .hero{position:relative; padding:80px 0 40px; overflow:hidden}
+    .hero-grid{display:grid; grid-template-columns:1.2fr .9fr; gap:28px}
+    .chip{display:inline-flex; align-items:center; gap:8px; padding:8px 12px; border-radius:999px; background:linear-gradient( to right, #101633, #0c132a); border:1px solid #1f294e; color:var(--muted); font-size:12px}
+    .chip .dot{width:8px; height:8px; border-radius:999px; background:linear-gradient(135deg, var(--accent), #22d3ee)}
+    .h1{font-size:38px; line-height:1.1; margin:14px 0 12px; letter-spacing:.1px}
+    .lead{color:var(--muted); font-size:16px; max-width:58ch}
+    .hero-card{background:linear-gradient(180deg, rgba(103,232,249,.08), rgba(124,58,237,.06)); border:1px solid #20305f; border-radius:var(--radius); padding:16px; box-shadow:var(--shadow)}
+    .banner{aspect-ratio:16/9; border-radius:16px; background:#0e1733; border:1px dashed #2a3a6a; display:grid; place-items:center; color:#87a0ff}
+    .section{padding:60px 0}
+    .grid-2{display:grid; grid-template-columns:1fr 1fr; gap:22px}
+    .grid-3{display:grid; grid-template-columns:repeat(3,1fr); gap:22px}
+    .grid-4{display:grid; grid-template-columns:repeat(4,1fr); gap:22px}
+    @media (max-width:980px){ .hero-grid, .grid-2, .grid-3, .grid-4{grid-template-columns:1fr} .h1{font-size:30px}}
+    .card{background:var(--glass); border:1px solid #1d274d; border-radius:var(--radius); padding:24px; box-shadow:var(--shadow)}
+    .kpis{display:grid; grid-template-columns:repeat(4,1fr); gap:16px}
+    @media (max-width:980px){ .kpis{grid-template-columns:repeat(2,1fr)}}
+    .kpi{background:linear-gradient(180deg, #0d1736, #0b122b); border:1px solid #1f2a52; border-radius:18px; padding:18px}
+    .kpi b{font-size:22px; display:block}
+    .badge{display:inline-flex; align-items:center; gap:8px; font-size:12px; background:var(--badge); padding:6px 10px; border-radius:999px; border:1px solid #1f2a52; color:#b9c5ee}
+    .pill{display:inline-flex; gap:8px; align-items:center; padding:10px 14px; border-radius:999px; border:1px solid #2b3566; background:#0d1533}
+    .list{display:grid; gap:10px; color:var(--muted)}
+    .list li{list-style:none; background:rgba(255,255,255,.02); border:1px solid #1f2a52; padding:12px 14px; border-radius:12px}
+    .subtitle{font-weight:800; letter-spacing:.3px; margin:0 0 8px}
+    .muted{color:var(--muted)}
+    .two-col{display:grid; grid-template-columns:1fr 1fr; gap:18px}
+    @media (max-width:980px){ .two-col{grid-template-columns:1fr}}
+    .placeholder{background:#0e1733; border:1px dashed #2a3a6a; border-radius:16px; min-height:220px; display:grid; place-items:center; color:#7ea2ff}
+    .row{display:flex; gap:10px; flex-wrap:wrap}
+    .logos{display:grid; grid-template-columns:repeat(6,1fr); gap:12px}
+    @media (max-width:980px){ .logos{grid-template-columns:repeat(3,1fr)}}
+    .logo{background:#0d1533; border:1px solid #233165; border-radius:14px; height:58px; display:grid; place-items:center; color:#7ea2ff}
+    .quote{background:linear-gradient(180deg, rgba(124,58,237,.08), rgba(103,232,249,.06)); border:1px solid #2a3a6a; border-radius:18px; padding:20px}
+    .footer{padding:40px 0 70px; border-top:1px solid #1e2644; color:#93a0cc}
+    .fade-in{animation:fade .8s ease both; transform:translateY(8px); opacity:0}
+    @keyframes fade{to{transform:none;opacity:1}}
+    .scroll{scroll-margin-top:90px}
+  </style>
+</head>
+<body>
+  <!-- Nav -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="brand">
+        <div class="brand-badge" aria-hidden="true"></div>
+        <span>Strategic Comms — Case Study</span>
+      </div>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#brief">Brief</a>
+        <a href="#strategy">Stratégie</a>
+        <a href="#results">Résultats</a>
+        <a href="#role">Mon rôle</a>
+        <a class="btn btn-outline" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="fade-in" style="animation-delay:.05s">
+        <div class="chip"><span class="dot"></span> CEED Morocco × CEED Global — Casablanca</div>
+        <h1 class="h1">CEED Global Annual Conference — <span style="background:linear-gradient(135deg, var(--accent), #a78bfa); -webkit-background-clip:text; background-clip:text; color:transparent">Strategic Communications</span> for a B2B Ecosystem</h1>
+        <p class="lead">
+          22–24 Oct. (Hyatt Regency). Une conférence internationale pensée comme un moteur de <b>croissance B2B</b> : branding, digital, PR et orchestration d’événement pour activer le réseau, attirer les décideurs et mesurer l’impact.
+        </p>
+        <div class="row" style="margin-top:16px">
+          <span class="pill">Theme: <b>Doubling the Size of Your Business</b></span>
+          <span class="pill">Audience: Entrepreneurs, Investors, C-Level</span>
+          <a href="#results" class="btn">Voir les résultats</a>
+        </div>
+      </div>
+      <div class="hero-card fade-in" style="animation-delay:.15s">
+        <div class="banner">Hero banner — Replace with keynote / stage photo (16:9)</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brief & Objectives -->
+  <section id="brief" class="section scroll">
+    <div class="container grid-2">
+      <div class="card fade-in">
+        <h3 class="subtitle">Brief & Contexte</h3>
+        <p class="muted">
+          CEED Morocco, membre du réseau international CEED, accueille pour la première fois en Afrique la conférence annuelle globale. Objectif : <b>positionner le Maroc comme hub de l’entrepreneuriat</b> et accélérer les connexions entre fondateurs, investisseurs et institutions.
+        </p>
+        <ul class="list" style="margin-top:12px">
+          <li>Aligner <b>narratif de marque</b> & promesse de valeur autour de la croissance “smart”.</li>
+          <li>Activer un <b>mix Digital + PR</b> pour maximiser l’awareness et la conversion.</li>
+          <li>Orchestrer des <b>expériences Event</b> utiles (B2B meetings, pitchs, workshops).</li>
+        </ul>
+      </div>
+      <div class="card fade-in" style="animation-delay:.08s">
+        <h3 class="subtitle">KPI visés</h3>
+        <div class="kpis" style="margin-top:6px">
+          <div class="kpi"><b>400+</b><span class="muted">Participants</span></div>
+          <div class="kpi"><b>300+</b><span class="muted">B2B Meetings</span></div>
+          <div class="kpi"><b>10k</b><span class="muted">Visiteurs uniques</span></div>
+          <div class="kpi"><b>1 MDH</b><span class="muted">AD Value PR</span></div>
+        </div>
+        <div class="row" style="margin-top:12px">
+          <span class="badge">Region: Africa / Global</span>
+          <span class="badge">Format: 3 jours</span>
+          <span class="badge">Casablanca — Hyatt Regency</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Idea & Positioning -->
+  <section class="section">
+    <div class="container">
+      <div class="grid-2">
+        <div class="card fade-in">
+          <h3 class="subtitle">Idée & Positionnement</h3>
+          <p class="muted">“Croissance par le réseau et le savoir-faire.” Un dispositif éditorial et expérientiel pour connecter des profils complémentaires, favoriser le partage d’expérience et déclencher des opportunités concrètes.</p>
+          <ul class="list" style="margin-top:12px">
+            <li>Keynote orientées <b>how-to</b> (innovation, brand, scale-up).</li>
+            <li>Tracks pratiques : <b>export USA</b>, <b>capital early stage</b>, <b>doing business in Africa</b>.</li>
+            <li>Pitchs (startups, growth, early stage) & <b>investor readiness</b>.</li>
+          </ul>
+        </div>
+        <div class="two-col fade-in" style="animation-delay:.05s">
+          <div class="placeholder">Image placeholder — Networking / crowd</div>
+          <div class="placeholder">Image placeholder — Theme visual / Smart Growth</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Speakers -->
+  <section class="section">
+    <div class="container card fade-in">
+      <div class="row" style="justify-content:space-between; align-items:center">
+        <h3 class="subtitle">Speakers phares</h3>
+        <span class="badge">Sélection</span>
+      </div>
+      <div class="grid-3" style="margin-top:12px">
+        <div class="placeholder">Victor Hwang — T2VC — Auteur “The Rainforest”</div>
+        <div class="placeholder">Peter Righi — CEED Global / SEAF</div>
+        <div class="placeholder">Conseiller innovation — Maison Blanche (USA)</div>
+      </div>
+      <div class="grid-3" style="margin-top:12px">
+        <div class="placeholder">Rabia El Alama — AmCham Morocco</div>
+        <div class="placeholder">Amal Benaissa — BMCE Bank Group</div>
+        <div class="placeholder">Adel Mokhtari — BP212</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Strategy -->
+  <section id="strategy" class="section scroll">
+    <div class="container grid-2">
+      <div class="card fade-in">
+        <h3 class="subtitle">Stratégie Digitale</h3>
+        <ul class="list">
+          <li>Site dédié (agenda, speakers, inscription).</li>
+          <li>Facebook Ads (posts & events), bannières Lematin / Yabiladi, newsletter Panorapost.</li>
+          <li>Community Management (Facebook, Twitter) + <b>emailing B2B (70k)</b>.</li>
+          <li>Assistance téléphonique à l’inscription.</li>
+        </ul>
+        <div class="two-col" style="margin-top:12px">
+          <div class="placeholder">Visual — Web banners (16:9)</div>
+          <div class="placeholder">Visual — Social posts (1:1)</div>
+        </div>
+      </div>
+      <div class="card fade-in" style="animation-delay:.06s">
+        <h3 class="subtitle">PR & Media</h3>
+        <ul class="list">
+          <li>Coverage multi-supports : <b>Le Matin</b>, <b>Les Échos</b>, <b>Forbes (USA)</b>, TV & Radio.</li>
+          <li>Interviews speakers & séquences JT Éco (2M).</li>
+          <li>Press kit & angles “ecosystème entrepreneurial marocain”.</li>
+        </ul>
+        <div class="two-col" style="margin-top:12px">
+          <div class="placeholder">Press clippings — Grid</div>
+          <div class="placeholder">Radio/TV segments</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Metrics -->
+  <section id="results" class="section scroll">
+    <div class="container grid-3">
+      <div class="card fade-in">
+        <h4 class="subtitle">Digital KPIs</h4>
+        <div class="kpis" style="margin-top:8px">
+          <div class="kpi"><b>31,56%</b><span class="muted">Inscrits via emailing</span></div>
+          <div class="kpi"><b>16,18%</b><span class="muted">Inscrits via social</span></div>
+          <div class="kpi"><b>+150%</b><span class="muted">Likes Facebook</span></div>
+          <div class="kpi"><b>+400%</b><span class="muted">Followers Twitter</span></div>
+          <div class="kpi"><b>10 000</b><span class="muted">Visiteurs uniques</span></div>
+          <div class="kpi"><b>50 000+</b><span class="muted">Impressions emailing</span></div>
+        </div>
+      </div>
+      <div class="card fade-in" style="animation-delay:.06s">
+        <h4 class="subtitle">PR Impact</h4>
+        <div class="kpis" style="margin-top:8px">
+          <div class="kpi"><b>50+</b><span class="muted">Supports couverts</span></div>
+          <div class="kpi"><b>1 MDH</b><span class="muted">AD Value</span></div>
+          <div class="kpi"><b>JT 2M</b><span class="muted">Segments TV</span></div>
+          <div class="kpi"><b>Radio</b><span class="muted">Interviews speakers</span></div>
+        </div>
+      </div>
+      <div class="card fade-in" style="animation-delay:.1s">
+        <h4 class="subtitle">Event Outcomes</h4>
+        <div class="kpis" style="margin-top:8px">
+          <div class="kpi"><b>400+</b><span class="muted">Participants</span></div>
+          <div class="kpi"><b>300+</b><span class="muted">B2B meetings</span></div>
+          <div class="kpi"><b>12</b><span class="muted">Projets pitchés</span></div>
+          <div class="kpi"><b>2000</b><span class="muted">Contacts B2B</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section">
+    <div class="container grid-3">
+      <div class="quote fade-in">
+        <b>“La meilleure édition à ce jour.”</b>
+        <p class="muted">— Peter Righi, CEED Global</p>
+      </div>
+      <div class="quote fade-in" style="animation-delay:.06s">
+        <b>“Preuve d’un écosystème marocain vivant et en plein essor.”</b>
+        <p class="muted">— Victor Hwang, T2VC</p>
+      </div>
+      <div class="quote fade-in" style="animation-delay:.1s">
+        <b>“Des opportunités concrètes de marché et de collaboration.”</b>
+        <p class="muted">— Rabia El Alama, AmCham</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partners -->
+  <section class="section">
+    <div class="container card fade-in">
+      <div class="row" style="justify-content:space-between; align-items:center">
+        <h3 class="subtitle">Partners & Sponsors</h3>
+        <span class="badge">Sélection</span>
+      </div>
+      <div class="logos" style="margin-top:12px">
+        <div class="logo">HP</div>
+        <div class="logo">CDG IT</div>
+        <div class="logo">AmCham</div>
+        <div class="logo">Media</div>
+        <div class="logo">Bank</div>
+        <div class="logo">Tech</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- My Role -->
+  <section id="role" class="section scroll">
+    <div class="container grid-2">
+      <div class="card fade-in">
+        <h3 class="subtitle">Mon Rôle</h3>
+        <ul class="list">
+          <li><b>Message Architecture</b> — concept, tagline, angles médias.</li>
+          <li><b>PR Orchestration</b> — press list, briefings, speaking points.</li>
+          <li><b>Digital Campaign</b> — paid social, emailing, analytics.</li>
+          <li><b>Event Content</b> — agenda copy, scripts de pitch, visuels.</li>
+        </ul>
+      </div>
+      <div class="card fade-in" style="animation-delay:.06s">
+        <h3 class="subtitle">Stack & Ops</h3>
+        <ul class="list">
+          <li>Mailchimp, Facebook Ads Manager, Google Analytics.</li>
+          <li>WordPress / CMS, Social scheduling, CRM B2B.</li>
+          <li>Workflow PR (brief speakers, media run-down, press room).</li>
+        </ul>
+        <div class="row" style="margin-top:12px">
+          <a class="btn btn-outline" href="#contact">Demander le kit (press + assets)</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="section">
+    <div class="container">
+      <div class="grid-3">
+        <div class="placeholder">Gallery — Replace with photos (16:9)</div>
+        <div class="placeholder">Gallery — Replace with photos (4:3)</div>
+        <div class="placeholder">Gallery — Replace with photos (1:1)</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" class="section">
+    <div class="container card fade-in" style="text-align:center">
+      <h3 class="subtitle">Envie d’un dispositif similaire ?</h3>
+      <p class="muted">Je conçois des opérations de communication orientées résultats pour des environnements B2B complexes.</p>
+      <div class="row" style="justify-content:center; margin-top:14px">
+        <a class="btn" href="https://calendly.com/" target="_blank" rel="noopener">Book a 20-min call</a>
+        <a class="btn btn-outline" href="#" target="_blank" rel="noopener">Voir d’autres cases</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container two-col">
+      <div>© <span id="year"></span> Strategic Communications — Portfolio</div>
+      <div style="text-align:right">Design: premium, minimal, dark-mode first</div>
+    </div>
+  </footer>
+
+  <script>
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // Respect reduced motion
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      for (const el of document.querySelectorAll('.fade-in')) el.style.animation = 'none';
+    }
+  </script>
+</body>
+</html>
